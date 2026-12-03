@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-01T21:28+00:00",
- "total": 308,
- "nouvelles": 39,
+ "mis_a_jour": "2026-12-03T02:37+00:00",
+ "total": 334,
+ "nouvelles": 37,
  "sources": {
   "University of Nottingham": {
    "ok": true,
-   "offres": 13
+   "offres": 12
   },
   "Harper Adams University": {
    "ok": true,
@@ -44,8 +44,8 @@
    "offres": 0
   },
   "University of Worcester": {
-   "ok": true,
-   "offres": 0
+   "ok": false,
+   "erreur": "aucun fil doctorat trouvé sur la page RSS"
   },
   "University of Lincoln": {
    "ok": true,
@@ -65,11 +65,11 @@
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 3
+   "offres": 2
   },
   "Opportunities for Youth": {
    "ok": true,
-   "offres": 4
+   "offres": 2
   },
   "PositionClub (Telegram)": {
    "ok": true,
@@ -81,7 +81,7 @@
   },
   "PhDFinderUK (Telegram)": {
    "ok": true,
-   "offres": 19
+   "offres": 18
   }
  }
 }
