@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-08T14:39+00:00",
- "total": 442,
- "nouvelles": 35,
+ "mis_a_jour": "2026-12-09T16:58+00:00",
+ "total": 460,
+ "nouvelles": 21,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -17,15 +17,15 @@
   },
   "Opportunity Desk": {
    "ok": true,
-   "offres": 3
+   "offres": 2
   },
   "Opportunities for Africans": {
    "ok": true,
-   "offres": 5
+   "offres": 4
   },
   "DAAD": {
    "ok": true,
-   "offres": 26
+   "offres": 27
   },
   "Université de Copenhague": {
    "ok": true,
@@ -68,8 +68,8 @@
    "offres": 1
   },
   "Opportunities for Youth": {
-   "ok": true,
-   "offres": 6
+   "ok": false,
+   "erreur": "403 Client Error: Forbidden for url: https://opportunitiesforyouth.org/feed/"
   },
   "PositionClub (Telegram)": {
    "ok": true,
