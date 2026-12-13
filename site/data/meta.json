@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-12T18:30+00:00",
- "total": 510,
- "nouvelles": 13,
+ "mis_a_jour": "2026-12-13T18:00+00:00",
+ "total": 512,
+ "nouvelles": 2,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -24,8 +24,8 @@
    "offres": 4
   },
   "DAAD": {
-   "ok": true,
-   "offres": 26
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='api.daad.de', port=443): Max retries exceeded with url: /api/feeds/rss/en/phd.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.daad.de', port=443) at 0x7b9c3ec86"
   },
   "Université de Copenhague": {
    "ok": true,
@@ -60,16 +60,16 @@
    "offres": 0
   },
   "PhDFinder": {
-   "ok": true,
-   "offres": 8
+   "ok": false,
+   "erreur": "403 Client Error: Forbidden for url: https://phdfinder.com/feed/"
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 2
+   "offres": 1
   },
   "Opportunities for Youth": {
    "ok": true,
-   "offres": 4
+   "offres": 5
   },
   "PositionClub (Telegram)": {
    "ok": true,
