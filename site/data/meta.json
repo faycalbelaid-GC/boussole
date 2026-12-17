@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-16T14:35+00:00",
- "total": 582,
- "nouvelles": 48,
+ "mis_a_jour": "2026-12-17T10:02+00:00",
+ "total": 601,
+ "nouvelles": 24,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -24,8 +24,8 @@
    "offres": 3
   },
   "DAAD": {
-   "ok": true,
-   "offres": 49
+   "ok": false,
+   "erreur": "403 Client Error: Forbidden for url: https://api.daad.de/api/feeds/rss/en/phd.xml"
   },
   "Université de Copenhague": {
    "ok": true,
@@ -40,8 +40,8 @@
    "offres": 0
   },
   "Birmingham City University": {
-   "ok": true,
-   "offres": 0
+   "ok": false,
+   "erreur": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "University of Worcester": {
    "ok": false,
@@ -61,7 +61,7 @@
   },
   "PhDFinder": {
    "ok": true,
-   "offres": 8
+   "offres": 9
   },
   "Opportunities Corners": {
    "ok": true,
@@ -69,7 +69,7 @@
   },
   "Opportunities for Youth": {
    "ok": true,
-   "offres": 4
+   "offres": 3
   },
   "PositionClub (Telegram)": {
    "ok": true,
@@ -81,7 +81,7 @@
   },
   "PhDFinderUK (Telegram)": {
    "ok": true,
-   "offres": 16
+   "offres": 14
   }
  }
 }
