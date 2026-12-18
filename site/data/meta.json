@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-17T10:02+00:00",
- "total": 601,
- "nouvelles": 24,
+ "mis_a_jour": "2026-12-18T09:49+00:00",
+ "total": 628,
+ "nouvelles": 30,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -17,11 +17,11 @@
   },
   "Opportunity Desk": {
    "ok": true,
-   "offres": 3
+   "offres": 4
   },
   "Opportunities for Africans": {
    "ok": true,
-   "offres": 3
+   "offres": 2
   },
   "DAAD": {
    "ok": false,
@@ -40,8 +40,8 @@
    "offres": 0
   },
   "Birmingham City University": {
-   "ok": false,
-   "erreur": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "offres": 0
   },
   "University of Worcester": {
    "ok": false,
@@ -61,11 +61,11 @@
   },
   "PhDFinder": {
    "ok": true,
-   "offres": 9
+   "offres": 8
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 4
+   "offres": 3
   },
   "Opportunities for Youth": {
    "ok": true,
@@ -81,7 +81,7 @@
   },
   "PhDFinderUK (Telegram)": {
    "ok": true,
-   "offres": 14
+   "offres": 18
   }
  }
 }
