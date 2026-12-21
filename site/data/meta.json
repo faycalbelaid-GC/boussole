@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-20T09:33+00:00",
- "total": 658,
- "nouvelles": 13,
+ "mis_a_jour": "2026-12-21T10:51+00:00",
+ "total": 653,
+ "nouvelles": 4,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -13,11 +13,11 @@
   },
   "Scholars4Dev": {
    "ok": true,
-   "offres": 2
+   "offres": 1
   },
   "Opportunity Desk": {
-   "ok": true,
-   "offres": 3
+   "ok": false,
+   "erreur": "HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=30)"
   },
   "Opportunities for Africans": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "DAAD": {
    "ok": false,
-   "erreur": "HTTPSConnectionPool(host='api.daad.de', port=443): Max retries exceeded with url: /api/feeds/rss/en/phd.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.daad.de', port=443) at 0x7f4ed02e0"
+   "erreur": "HTTPSConnectionPool(host='api.daad.de', port=443): Max retries exceeded with url: /api/feeds/rss/en/phd.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.daad.de', port=443) at 0x7fa842dd9"
   },
   "Université de Copenhague": {
    "ok": true,
@@ -60,16 +60,16 @@
    "offres": 0
   },
   "PhDFinder": {
-   "ok": true,
-   "offres": 8
+   "ok": false,
+   "erreur": "403 Client Error: Forbidden for url: https://phdfinder.com/feed/"
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 1
+   "offres": 2
   },
   "Opportunities for Youth": {
-   "ok": false,
-   "erreur": "403 Client Error: Forbidden for url: https://opportunitiesforyouth.org/feed/"
+   "ok": true,
+   "offres": 2
   },
   "PositionClub (Telegram)": {
    "ok": true,
@@ -77,11 +77,11 @@
   },
   "AzarApply (Telegram)": {
    "ok": true,
-   "offres": 1
+   "offres": 0
   },
   "PhDFinderUK (Telegram)": {
    "ok": true,
-   "offres": 19
+   "offres": 18
   }
  }
 }
