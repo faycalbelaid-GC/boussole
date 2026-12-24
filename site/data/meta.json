@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-23T10:24+00:00",
- "total": 708,
- "nouvelles": 31,
+ "mis_a_jour": "2026-12-24T10:38+00:00",
+ "total": 716,
+ "nouvelles": 9,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -16,16 +16,16 @@
    "offres": 1
   },
   "Opportunity Desk": {
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=30)"
+   "ok": true,
+   "offres": 0
   },
   "Opportunities for Africans": {
    "ok": true,
    "offres": 1
   },
   "DAAD": {
-   "ok": false,
-   "erreur": "HTTPSConnectionPool(host='api.daad.de', port=443): Max retries exceeded with url: /api/feeds/rss/en/phd.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.daad.de', port=443) at 0x7f71fa4ce"
+   "ok": true,
+   "offres": 0
   },
   "Université de Copenhague": {
    "ok": true,
@@ -61,15 +61,15 @@
   },
   "PhDFinder": {
    "ok": true,
-   "offres": 9
+   "offres": 6
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 3
+   "offres": 2
   },
   "Opportunities for Youth": {
    "ok": true,
-   "offres": 5
+   "offres": 4
   },
   "PositionClub (Telegram)": {
    "ok": true,
@@ -81,7 +81,7 @@
   },
   "PhDFinderUK (Telegram)": {
    "ok": true,
-   "offres": 18
+   "offres": 19
   }
  }
 }
