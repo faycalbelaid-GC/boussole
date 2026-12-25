@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-24T10:38+00:00",
- "total": 716,
- "nouvelles": 9,
+ "mis_a_jour": "2026-12-25T10:46+00:00",
+ "total": 738,
+ "nouvelles": 25,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -17,7 +17,7 @@
   },
   "Opportunity Desk": {
    "ok": true,
-   "offres": 0
+   "offres": 4
   },
   "Opportunities for Africans": {
    "ok": true,
@@ -61,11 +61,11 @@
   },
   "PhDFinder": {
    "ok": true,
-   "offres": 6
+   "offres": 8
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 2
+   "offres": 1
   },
   "Opportunities for Youth": {
    "ok": true,
