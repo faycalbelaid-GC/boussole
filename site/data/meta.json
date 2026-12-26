@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-25T10:46+00:00",
- "total": 738,
- "nouvelles": 25,
+ "mis_a_jour": "2026-12-26T10:15+00:00",
+ "total": 745,
+ "nouvelles": 14,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -81,7 +81,7 @@
   },
   "PhDFinderUK (Telegram)": {
    "ok": true,
-   "offres": 19
+   "offres": 18
   }
  }
 }
