@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2026-12-27T10:31+00:00",
- "total": 771,
- "nouvelles": 29,
+ "mis_a_jour": "2026-12-28T11:48+00:00",
+ "total": 781,
+ "nouvelles": 11,
  "sources": {
   "University of Nottingham": {
    "ok": true,
@@ -21,11 +21,11 @@
   },
   "Opportunities for Africans": {
    "ok": true,
-   "offres": 2
+   "offres": 1
   },
   "DAAD": {
    "ok": false,
-   "erreur": "HTTPSConnectionPool(host='api.daad.de', port=443): Max retries exceeded with url: /api/feeds/rss/en/phd.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.daad.de', port=443) at 0x7f5776ba2"
+   "erreur": "403 Client Error: Forbidden for url: https://api.daad.de/api/feeds/rss/en/phd.xml"
   },
   "Université de Copenhague": {
    "ok": true,
@@ -60,12 +60,12 @@
    "offres": 0
   },
   "PhDFinder": {
-   "ok": false,
-   "erreur": "403 Client Error: Forbidden for url: https://phdfinder.com/feed/"
+   "ok": true,
+   "offres": 9
   },
   "Opportunities Corners": {
    "ok": true,
-   "offres": 1
+   "offres": 0
   },
   "Opportunities for Youth": {
    "ok": true,
