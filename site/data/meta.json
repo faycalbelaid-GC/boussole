@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-31T11:14+00:00",
- "total": 810,
- "nouvelles": 17,
+ "mis_a_jour": "2027-01-01T11:22+00:00",
+ "total": 805,
+ "nouvelles": 16,
  "sources": {
   "University of Nottingham": {
    "ok": true,
-   "offres": 15
+   "offres": 14
   },
   "Harper Adams University": {
    "ok": false,
@@ -17,15 +17,15 @@
   },
   "Opportunity Desk": {
    "ok": true,
-   "offres": 3
+   "offres": 0
   },
   "Opportunities for Africans": {
    "ok": true,
-   "offres": 2
+   "offres": 4
   },
   "DAAD": {
-   "ok": true,
-   "offres": 0
+   "ok": false,
+   "erreur": "403 Client Error: Forbidden for url: https://api.daad.de/api/feeds/rss/en/phd.xml"
   },
   "Université de Copenhague": {
    "ok": true,
@@ -61,7 +61,7 @@
   },
   "PhDFinder": {
    "ok": true,
-   "offres": 9
+   "offres": 8
   },
   "Opportunities Corners": {
    "ok": true,
@@ -69,7 +69,7 @@
   },
   "Opportunities for Youth": {
    "ok": true,
-   "offres": 3
+   "offres": 6
   },
   "PositionClub (Telegram)": {
    "ok": true,
